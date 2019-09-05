@@ -7,7 +7,7 @@ as long as the motor is carefully sized to the application in respect to torque 
 Switched reluctance motors are very large stepping motors with a reduced pole count, and generally are 
 closed-loop commutated
 
-
+![image](https://cdn11.bigcommerce.com/s-itwgldve/images/stencil/1280x1280/products/256/3543/High_Torque_profile_pic__53143.1537470703.png?c=2?imbypass=on)
 ## Dc motor
 DC motor is any of a class of rotary electrical machines that converts direct 
 current electrical energy into mechanical energy. The most common types rely on 
@@ -24,6 +24,8 @@ appliances. Larger DC motors are currently used in propulsion of electric vehicl
 elevator and hoists, and in drives for steel rolling mills. The advent of power 
 electronics has made replacement of DC motors with AC motors possible in many
 application 
+
+![image](https://4.imimg.com/data4/LW/QD/MY-125053/dc-motor-500x500.jpg)
 
 ## Heat sealing bar
 A heat sealer is a machine used to seal products, packaging, and other 
@@ -52,3 +54,6 @@ Similar to incandescent lamps (and unlike most fluorescent lamps), LEDs come to
 full brightness immediately with no warm-up delay. Frequent switching on and off 
 does not reduce life expectancy as with fluorescent lighting.Light output 
 decreases gradually over the lifetime of the LED (see Efficiency droop section).
+
+
+![image](https://www.lights2you.com.au/media/catalog/product/cache/1/image/374x/9df78eab33525d08d6e5fb8d27136e95/h/v/hv9523-5w-main.jpg)
